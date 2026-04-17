@@ -1,0 +1,419 @@
+*{
+    padding: 0px;
+    margin:0px;
+      box-sizing: border-box;
+}
+body{
+    background-color:#000a1f;
+    color: antiquewhite;
+    
+}
+
+.profile-pic 
+{
+  width: 160px;        
+  height: 160px;
+  border-radius: 50%;  
+  object-fit:fill;  
+  border: 1px solid white; 
+  margin-top:200px;
+  margin-right: 10px;
+  max-width: 350px;
+  box-shadow: 0 10px 25px rgba(146, 206, 118, 0.95);
+  transition: transform 0.5s ease,box-shadow 0.5s ease;
+  
+}
+.profile-pic:hover{
+    transform: translate y(20px);
+    box-shadow: 0 18px 35px rgba(117, 193, 162, 10.80);
+}
+
+
+.containernav{
+    color: aliceblue;
+    font-size:medium;
+    position: relative;
+    top:5px;
+    left:5px;
+    font-size: 16px;
+    border-bottom:2px solid white;
+}
+.nav-links{
+    display:flex;
+    position:absolute;
+    top:10px;
+    right:20px;
+    gap:10px;
+    list-style: none;
+    padding: 0px;
+    margin:0px;
+   
+}
+.nav-links li a{
+    color: aliceblue;
+    text-decoration: none;
+}
+.nav-links li a:hover{
+    color:chartreuse;
+}
+.container{
+    padding:20px;
+    margin-bottom:50px;
+
+}
+.sub-title{
+    padding-top:250px;
+    margin-left:80px;
+    margin-bottom: 290px;
+    color:aquamarine;
+    font-size: 26px;
+    border-top: 2px solid whitesmoke;
+    text-align:justify;
+    margin-top: 20px;
+    
+}
+.title{
+    margin-left:200px;
+    font-size: 36px;
+    transition: transform 1s ease-in-out;
+    font-optical-sizing:auto;
+    margin-top: -250px;
+}
+.title:hover{
+    transform: scale(1.2);
+}
+.description{
+    margin-left:150px ;
+    font-size: 16px;
+    padding:20px;
+}
+.primary{
+    padding: 5px ;
+    background-color: beige;
+    display: inline-block;
+    color: #000a1f;
+    font-size: 26px;
+    margin-left: 190px;
+    border-radius: 5px;
+    margin-right:10px;
+
+}
+.outline{
+    padding: 5px ;
+    background-color: beige;
+    display: inline-block;
+    color: #000a1f;
+    font-size: 26px;
+    margin-left: 150px;
+    border-radius: 5px;
+
+}
+.title1{
+    padding:10px;
+    display:inline-flex;
+   margin-bottom: 50px;
+    font-size: 50px;
+    list-style: none;
+    background-color:azure;
+    color: black;
+    border-radius: 10px;
+    margin-left:50px ;
+    font-size: 30px;
+    margin-top: 40px;
+}
+.container1{
+    font-size:16px;
+   margin-left: 30px;
+    padding:25px;
+    margin-top: 50px;
+    margin-bottom: 15px;
+    border:1px solid white;
+    border-radius: 15px;
+    font-size: 20px;
+    color: aliceblue;
+    box-shadow: 0 10px 25px rgba(168, 186, 196, 0.9);
+    transition: transform 0.5s ease,box-shadow;
+}
+.container1:hover{
+    transform: translateX(4px) scaleY(1.2);
+}
+.project1{
+    padding:10px;
+    margin:10px;
+    font-display: swap;
+    font-family: 'Times New Roman', Times, serif;
+    display:inline-block;
+    background-color:azure;
+    color: black;
+    border-radius: 10px;
+     box-shadow: 0 10px 25px rgba(168, 186, 196, 0.3);
+    transition: transform 0.5s ease,box-shadow;
+
+}
+.container2{
+    font-size:16px;
+    margin-left: 40px;
+    padding:20px;
+    margin-top: 90px;
+    margin-bottom: 15px;
+    border:1px solid white;
+    border-radius: 10px;
+    display: inline-block;
+    color: aliceblue;
+    transition: transform 1s ease-in-out;
+    font-optical-sizing:auto;
+     box-shadow: 0 10px 25px rgba(168, 186, 196, 0.9);
+
+}
+.container2:hover{
+    transform: scale(1.2) translateZ(2px);
+
+}
+.project2{
+    padding:10px;
+    margin:10px;
+    font-display: swap;
+    font-family: 'Times New Roman', Times, serif;
+    display:inline-block;
+    background-color:azure;
+    color: black;
+    border-radius: 10px;
+     box-shadow: 0 10px 25px rgba(168, 186, 196, 0.3);
+    transition: transform 0.5s ease,box-shadow;
+
+}
+.container3{
+    font-size:16px;
+    margin-left: 50px;
+    padding:20px;
+    margin-top: 90px;
+    margin-bottom: 15px;
+    border:1px solid white;
+    border-radius: 10px;
+    display: inline-block;
+    color: aliceblue;
+    transition: transform 1s ease-in-out;
+    font-optical-sizing:auto;
+     box-shadow: 0 10px 25px rgba(168, 186, 196, 0.9);
+
+
+}
+.container3:hover{
+     transform: scale(1.2);
+
+}
+.project3{ padding:10px;
+    margin:10px;
+    font-display: swap;
+    font-family: 'Times New Roman', Times, serif;
+    display:inline-block;
+    background-color:azure;
+    color: black;
+    border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(168, 186, 196, 0.3);
+    transition: transform 0.5s ease,box-shadow;
+
+}
+.container4{
+    font-size:16px;
+    margin-left: 60px;
+    padding:20px;
+    margin-top: 90px;
+    margin-bottom: 15px;
+    border:1px solid white;
+    border-radius: 10px;
+    display: inline-block;
+    color: aliceblue;
+    transition: transform 1s ease-in-out;
+    font-optical-sizing:auto;
+      box-shadow: 0 10px 25px rgba(168, 186, 196, 0.9);
+
+}
+.container4:hover{
+    transform: scale(1.2);
+
+}
+.container5{
+    font-size:16px;
+    margin-left: 60px;
+    padding:20px;
+    margin-top: 90px;
+    margin-bottom: 15px;
+    border:1px solid white;
+    border-radius: 10px;
+    display: inline-block;
+    color: aliceblue;
+       box-shadow: 0 10px 25px rgba(168, 186, 196, 2.3);
+    
+
+
+}
+.container6{
+    font-size:16px;
+    margin-left: 60px;
+    padding:20px;
+    margin-top: 90px;
+    margin-bottom: 15px;
+    border:1px solid white;
+    border-radius: 10px;
+    display: inline-block;
+    color: aliceblue;
+    margin-top: 60px;
+        box-shadow: 0 10px 25px rgba(168, 186, 196, 2.3);
+   
+
+}
+.container7{
+    font-size:16px;
+    margin-left: 60px;
+    padding:20px;
+    margin-top: 90px;
+    margin-bottom: 15px;
+    text-align: center;
+    border-radius: 10px;
+    display: flex;
+    color: aliceblue;
+
+}
+.skill{
+    display: flex;
+    margin-top:70px;
+    gap:40px;
+    list-style: none;
+   
+
+}
+.skill li1{
+    border:1px solid white;
+    border-radius: 6px;
+    color:black;
+    background-color: antiquewhite;
+   
+}
+.skill li2{
+     border:1px solid white;
+    border-radius: 6px;
+    color:black;
+    background-color: antiquewhite;
+
+}
+.skill li3{
+     border:1px solid white;
+    border-radius: 6px;
+    color:black;
+    background-color: antiquewhite;
+
+}
+.skill li4{
+     border:1px solid white;
+    border-radius: 6px;
+    color:black;
+    background-color: antiquewhite;
+
+}
+.skill li5{
+     border:1px solid white;
+    border-radius: 6px;
+    color:black;
+    background-color: antiquewhite;
+
+}
+.skill li6{
+     border:1px solid white;
+    border-radius: 6px;
+    color:black;
+    background-color: antiquewhite;
+
+}
+.skill li7{
+     border:1px solid white;
+    border-radius: 6px;
+    color:black;
+    background-color: antiquewhite;
+
+}
+.skill li8{
+     border:1px solid white;
+    border-radius: 6px;
+    color:black;
+    background-color: antiquewhite;
+
+}
+.skill li9{
+     border:1px solid white;
+    border-radius: 6px;
+    color:black;
+    background-color: antiquewhite;
+
+}
+.skill li10{
+     border:1px solid white;
+    border-radius: 6px;
+    color:black;
+    background-color: antiquewhite;
+
+}
+
+.container8{
+    font-size:16px;
+    margin-left: 60px;
+    padding:30px;
+    margin-top: 100px;
+    margin-bottom: 15px;
+    border:1px solid white;
+    border-radius: 10px;
+    display: inline-block;
+    color: aliceblue;
+     box-shadow: 0 10px 25px rgba(168, 186, 196, 0.5);
+    transition: transform 0.5s ease,box-shadow;
+}
+.container8 h2{
+    color:bisque
+
+    
+}
+.container8:hover{
+     transform: scale(1.2) translateZ(2px);
+
+}
+.container10{
+    font-size:16px;
+     box-shadow: 0 10px 25px rgba(168, 186, 196, 0.9);
+    padding:30px;
+    display: flex;
+    color: white;
+    text-align: center;
+    justify-content: center;
+   }
+.Contact {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    align-items: center;
+    height: 20vh;
+    margin-left: -110px;
+}
+
+.Contact li i {
+    font-size: 28px;
+    color: blueviolet;
+    cursor: pointer;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.Contact li i:hover {
+    transform: scale(1.2);
+    color: green;
+}
+    
+
+
+.company{
+    color:palegoldenrod;
+
+}
+.time{
+    color: palegoldenrod;
+}
